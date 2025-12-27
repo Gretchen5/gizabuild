@@ -1,0 +1,14 @@
+.wp-block-social-links {
+    @media screen and (max-width: breakpoint-max(md)) {
+        justify-content: center !important;
+    }
+}
+
+.giza-footer {
+    border-top: 10px solid $primary;
+    margin-top: 10px;
+}
+
+.footer-menu .menu-item a:hover {
+    text-decoration: underline;
+}

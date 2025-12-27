@@ -1,0 +1,165 @@
+.overlay {
+    content: '';
+    position: absolute;
+    inset: 0; // shorthand for top: 0; right: 0; bottom: 0; left: 0;
+    background: black;
+    opacity: .5;
+    pointer-events: none;
+    z-index: 1; 
+}
+
+  .subheading {
+    color: $gray-600;
+    text-transform: uppercase;
+    font-size: 0.8em;
+  }
+
+  .text-gold {
+    color: $orange;
+  }
+
+  .text-dk-gray {
+    color: $gray-800;
+  }
+
+// PADDING
+
+.py-20 {
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+  }
+  
+  .pt-20 {
+  padding-top: 5rem;
+  }
+  
+  .pt-20 {
+  padding-bottom: 5rem;
+  }
+  
+  .py-30 {
+  padding-top: 7.5rem;
+  padding-bottom: 7.5rem;
+  }
+  
+  .pt-30 {
+  padding-top: 7.5rem;
+  }
+  
+  .pb-30 {
+  padding-bottom: 7.5rem;
+  }
+  
+  .py-40 {
+  padding-top: 10rem;
+  padding-bottom: 10rem;
+  }
+  
+  .pt-40 {
+  padding-top: 10rem;
+  }
+  
+  .pb-40 {
+  padding-bottom: 10rem;
+  }
+  
+  .py-50 {
+  padding-top: 12.5rem;
+  padding-bottom: 12.5rem;
+  }
+  
+  .pt-50 {
+  padding-top: 12.5rem;
+  }
+  
+  .pb-50 {
+  padding-bottom: 12.5rem;
+  }
+  
+  .pb-60 {
+  padding-bottom: 15rem;
+  }
+  
+  .py-60 {
+  padding-top: 15rem;
+  padding-bottom: 15rem;
+  }
+  .pt-60 {
+      padding-top: 15rem;
+  }
+  .pb-70 {
+  padding-bottom: 17.5rem;
+  }
+  .py-70 {
+      padding-top: 17.5rem;
+      padding-bottom: 17.5rem;
+  }
+  .pt-70 {
+      padding-top: 17.5rem;
+  }
+  .pb-80 {
+      padding-bottom: 20rem;
+    }
+  .py-80 {
+          padding-top: 20rem;
+          padding-bottom: 20rem;
+  }
+  .pt-80 {
+          padding-top: 20rem;
+  }
+    
+  // BACKGROUND COLORS
+  // Light green
+  .bg-gray-100 {
+      background-color: $gray-100;
+  }
+// Medium Gray
+  .bg-gray-200 {
+    background-color: $gray-200;
+}
+
+.bg-gray-300 {
+  background-color: $gray-300;
+}
+
+// Lightest tan (footer and other places)
+.bg-gray-400 {
+  background-color: $gray-400;
+}
+
+.bg-gold {
+  background-color: $orange;
+}
+  
+  // FONTS
+  
+  .fw-24 {
+      font-size: 24px;
+  }
+
+  h1 {
+      font-size: clamp(2.5rem, 3.5vw, 3.5rem);
+      line-height: 1.2;
+      text-transform: uppercase;
+      font-weight: 700;
+      margin-bottom: 1rem;
+  }
+
+  h2 {
+      font-size: clamp(2rem, 2.2vw, 2.2rem);
+      line-height: 1.2;
+      font-weight: 600;
+      margin-bottom: 1rem;
+  }
+
+  h3 {
+    font-size: calc(.9rem + 0.6vw) !important;
+    @media screen and (max-width: 769px) {
+      font-size: calc(1.5rem + 0.6vw) !important;
+    }
+  }
+
+  #sidebar {
+    display: none;
+  }
+

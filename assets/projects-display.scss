@@ -1,0 +1,38 @@
+.project-tile {
+    aspect-ratio: 4 / 3;
+    transition: transform 0.3s ease;
+    
+  }
+  
+  .project-tile:hover {
+    transform: scale(1.02);
+  }
+
+  .project-tile-btn:hover {
+    cursor: pointer;
+    text-decoration: underline;
+  }
+  
+  .project-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+  }
+  
+  .project-tile:hover .project-overlay {
+    background: rgba(0, 0, 0, 0.3);
+
+  }
+  
+  .finger-pointer {
+    bottom: 10px;
+    right: 10px;
+    width: 20px;
+    @media screen and (min-width: 576px) {
+      width: 15px;
+    }
+    @media screen and (min-width: 768px) {
+      display: none;
+      visibility: hidden;
+    }
+  }

@@ -1,0 +1,51 @@
+  /* Top-left corner only */
+  .rounded-tl {
+    border-radius: 0.55rem; 
+    @media screen and (min-width: 768px) {
+      border-top-left-radius: 0.55rem;
+      border-top-right-radius: 0;
+      border-bottom-left-radius: 0;
+      border-bottom-right-radius: 0;
+    }
+  }
+  
+  /* Top-right corner only */
+  .rounded-tr {
+    border-radius: 0.55rem;
+    @media screen and (min-width: 768px) {
+      border-top-right-radius: 0.55rem;
+      border-top-left-radius: 0;
+      border-bottom-left-radius: 0;
+      border-bottom-right-radius: 0;
+    }
+  }
+  
+  /* Bottom-left corner only */
+  .rounded-bl {
+    border-radius: 0.55rem;
+    @media screen and (min-width: 768px) {
+      border-bottom-left-radius: 0.55rem;
+      border-top-right-radius: 0;
+      border-top-left-radius: 0;
+      border-bottom-right-radius: 0;
+      
+    }
+  }
+  
+  /* Bottom-right corner only */
+  .rounded-br {
+    border-radius: 0.55rem;
+    @media screen and (min-width: 768px) {
+      border-bottom-right-radius: 0.55rem;
+      border-top-right-radius: 0;
+      border-top-left-radius: 0;
+      border-bottom-left-radius: 0;
+    }
+  }
+
+  .rounded-mobile {
+    border-radius: 0.55rem;
+    @media screen and (min-width: 768px) {
+      border-radius: 0;
+    }
+  }
